@@ -1,0 +1,9 @@
+title: OpenRCT2
+description: Play and manage an OpenRCT2 park alongside Agent Zero in a shared Linux desktop. Download and install Triple Thrill Pack with progress and checksum verification, then use structured game tools, gameplay skills, bounded assist/co-play/autonomous modes, and verified checkpoints. Experimental Debian 13 ARM64 support; game data is downloaded separately or supplied by the user.
+github: https://github.com/TerminallyLazy/a0-openrct2
+tags:
+  - integration
+  - agents
+  - tools
+  - ui
+  - automation
