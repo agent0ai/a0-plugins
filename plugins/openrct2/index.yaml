@@ -1,0 +1,9 @@
+title: OpenRCT2
+description: Play and manage an OpenRCT2 theme park alongside Agent Zero, with a shared Linux desktop, structured game tools, bounded assist/co-play/autonomous modes, and verified park checkpoints. Experimental Debian 13 ARM64 release; original RCT2 or compatible RCT Classic game data required.
+github: https://github.com/TerminallyLazy/a0-openrct2
+tags:
+  - integration
+  - agents
+  - tools
+  - ui
+  - automation
