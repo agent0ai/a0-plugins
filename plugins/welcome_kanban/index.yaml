@@ -1,0 +1,11 @@
+title: Welcome Kanban
+description: Organize work on project Kanban boards from the welcome screen, work cards in an orchestrator chat or with scheduled workers, and exchange boards with Hermes.
+github: https://github.com/3clyp50/welcome_kanban
+tags:
+  - welcome
+  - workflow
+  - automation
+  - scheduling
+screenshots:
+  - https://raw.githubusercontent.com/3clyp50/welcome_kanban/main/docs/board.png
+  - https://raw.githubusercontent.com/3clyp50/welcome_kanban/main/docs/new-task.png
