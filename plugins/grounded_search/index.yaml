@@ -1,0 +1,10 @@
+title: Grounded Search
+description: >-
+  Ask OpenRouter, DeepSeek, Perplexity, or Grok for a web-grounded answer with citations
+  from a single on-demand Agent Zero skill.
+github: https://github.com/3clyp50/a0-grounded-search
+tags:
+  - web-search
+  - tools
+  - llm
+  - integration
