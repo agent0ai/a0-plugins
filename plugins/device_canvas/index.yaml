@@ -1,5 +1,5 @@
 title: Device Canvas
-description: Stream and control iOS simulators and Android emulators in Agent Zero v3, with a floating preview, Expo support and optional agent and subagent controls.
+description: Run iOS, Android and Expo apps in the Agent Zero v3 sidebar and use App Store Connect for TestFlight, store listings and releases.
 github: https://github.com/TerminallyLazy/a0-device-canvas
 tags:
   - development
