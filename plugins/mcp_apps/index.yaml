@@ -1,0 +1,20 @@
+title: MCP Apps
+description: >-
+  Turn Agent Zero v3 into a universal MCP Apps (SEP-1865 ui://) host. Render
+  interactive web apps inline and fullscreen inside chat using sandboxed
+  iframes, strict CSP isolation, a full JSON-RPC 2.0 bridge, and optional lazy
+  schema compaction. Works with Excalidraw, Draw.io, OpenData, dashboards,
+  calculators, maps, or any custom SEP-1865 MCP server.
+github: https://github.com/kironkeyz/a0-mcp-apps
+tags:
+  - ui
+  - tools
+  - integration
+  - workflow
+  - web
+screenshots:
+  - https://raw.githubusercontent.com/kironkeyz/a0-mcp-apps/main/docs/desktop-inline.png
+  - https://raw.githubusercontent.com/kironkeyz/a0-mcp-apps/main/docs/desktop-drawio.png
+  - https://raw.githubusercontent.com/kironkeyz/a0-mcp-apps/main/docs/desktop-fullscreen.png
+  - https://raw.githubusercontent.com/kironkeyz/a0-mcp-apps/main/docs/desktop-settings.png
+  - https://raw.githubusercontent.com/kironkeyz/a0-mcp-apps/main/docs/mobile-fullscreen.png
