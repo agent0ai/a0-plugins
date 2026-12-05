@@ -1,0 +1,11 @@
+title: Crypto Audit
+description: Audit any folder, file or Git repository for cryptographic vulnerabilities, such as committed keys, broken ciphers and hashes, static IVs, weak randomness, disabled TLS checks and unverified JWTs. The agent confirms each finding in context, proposes minimal fix diffs with the migration they need, and inventories RSA and ECC usage for post-quantum planning.
+github: https://github.com/3clyp50/a0-crypto-audit
+tags:
+  - security
+  - development
+  - tools
+  - github
+screenshots:
+  - https://raw.githubusercontent.com/3clyp50/a0-crypto-audit/main/screenshots/scan.webp
+  - https://raw.githubusercontent.com/3clyp50/a0-crypto-audit/main/screenshots/report.webp
