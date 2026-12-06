@@ -1,0 +1,12 @@
+title: Model Training
+description: Train and fine-tune language and decision models from Agent Zero’s sidebar with native marimo notebooks, molab GPUs and Unsloth. Browse model catalogs, build datasets, monitor live charts and optionally assign a trained decision model to an agent.
+github: https://github.com/TerminallyLazy/a0-marimo-training
+tags:
+  - llm
+  - agents
+  - tools
+  - workflow
+  - ui
+screenshots:
+  - https://raw.githubusercontent.com/TerminallyLazy/a0-marimo-training/v0.2.2/docs/decision-training.png
+  - https://raw.githubusercontent.com/TerminallyLazy/a0-marimo-training/v0.2.2/docs/model-library.png
