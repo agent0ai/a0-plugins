@@ -1,0 +1,14 @@
+title: Gitea Projects
+description: See what changed in a project without leaving the chat, on your own Gitea. Read working changes and diffs with the changed words marked, follow the branch's commits, move between worktrees, and track open pull requests with their commit statuses and review state. Sign in with OAuth2 or share a token for each trusted instance, ask the agent for a review in one click, and push the previewed commit when the server allows it.
+github: https://github.com/3clyp50/gitea_projects
+tags:
+  - gitea
+  - development
+  - integration
+  - ui
+  - workflow
+screenshots:
+  - https://raw.githubusercontent.com/3clyp50/gitea_projects/main/screenshots/diff.webp
+  - https://raw.githubusercontent.com/3clyp50/gitea_projects/main/screenshots/pull-requests.webp
+  - https://raw.githubusercontent.com/3clyp50/gitea_projects/main/screenshots/commits.webp
+  - https://raw.githubusercontent.com/3clyp50/gitea_projects/main/screenshots/worktrees.webp
