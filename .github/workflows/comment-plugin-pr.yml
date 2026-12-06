@@ -1,0 +1,72 @@
+name: Comment Plugin PR Validation
+
+on:
+  workflow_run:
+    workflows: [Validate Plugin PR]
+    types: [completed]
+
+permissions:
+  actions: read
+
+jobs:
+  comment:
+    if: ${{ github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'failure' }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download validation output
+        id: download
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: validate-output
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+
+      - name: Create bot app token
+        id: bot-app-token
+        if: ${{ steps.download.outcome == 'success' }}
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.A0_BOT_APP_ID }}
+          owner: ${{ github.repository_owner }}
+          repositories: |
+            a0-plugins
+          private-key: ${{ secrets.A0_BOT_PRIVATE_KEY }}
+
+      - name: Comment validation failure on PR
+        if: ${{ steps.download.outcome == 'success' }}
+        uses: actions/github-script@v7
+        env:
+          HEAD_OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        with:
+          github-token: ${{ steps.bot-app-token.outputs.token }}
+          script: |
+            const fs = require('fs');
+            const { owner, repo } = context.repo;
+            const { HEAD_OWNER, HEAD_BRANCH, HEAD_SHA } = process.env;
+            const { data: pulls } = await github.rest.pulls.list({
+              owner,
+              repo,
+              state: 'open',
+              head: `${HEAD_OWNER}:${HEAD_BRANCH}`,
+            });
+            const pr = pulls.find((pull) => pull.head.sha === HEAD_SHA);
+            if (!pr) {
+              core.notice(`No open PR has head ${HEAD_SHA}; it was updated or closed.`);
+              return;
+            }
+            // The artifact was produced by a fork's workflow: read it as plain text only.
+            const reason = fs.readFileSync('validate_output.txt', 'utf8')
+              .split('\n')
+              .map((line) => line.trim())
+              .reverse()
+              .find((line) => line.startsWith('ERROR: ')) ?? 'Plugin submission validation failed.';
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: pr.number,
+              body: `## Plugin submission validation failed\n\n${reason.slice(0, 1000)}`,
+            });
