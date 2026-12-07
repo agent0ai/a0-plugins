@@ -1,0 +1,7 @@
+title: Side Chat
+description: A lightweight floating chat that mirrors your active Agent Zero chat's model preset and profile without creating sidebar chats or saved conversations.
+github: https://github.com/bdunn77/a0-side-chat
+tags:
+  - ui
+  - chat
+  - workflow
