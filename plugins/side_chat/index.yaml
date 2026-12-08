@@ -1,0 +1,7 @@
+title: Side Chat
+description: Ask a quick question in a floating window that stays on top of Agent Zero without touching your current chat. It reuses the model presets you already have, keeps one scratch conversation, and saves nothing, so your sidebar and chat history stay clean.
+github: https://github.com/bdunn77/a0-side-chat
+tags:
+  - ui
+  - chat
+  - workflow
