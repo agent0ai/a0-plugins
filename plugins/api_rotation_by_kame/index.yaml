@@ -1,4 +1,4 @@
-title: "KAME — free API key rotation"
+title: "Key-Aware Management Engine - API Rotation"
 description: "Many API keys and models as one pool, so rate limits and quota errors never stop your agent. Paste your keys comma-separated in one provider field: KAME picks the healthiest key for every call and moves to your next model when one is busy. Any provider, zero setup."
 github: https://github.com/Kame696/kame-api-rotation-for-agent-zero
 tags:
