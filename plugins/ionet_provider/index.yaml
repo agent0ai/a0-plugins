@@ -1,0 +1,7 @@
+title: IO Intelligence Provider
+description: Adds IO Intelligence by io.net as an OpenAI-compatible chat model provider with live model discovery and IO_NET_API_KEY support.
+github: https://github.com/smiraldr/agent-zero-ionet-provider
+tags:
+  - llm
+  - provider
+  - integration
