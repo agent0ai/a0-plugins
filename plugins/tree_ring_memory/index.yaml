@@ -1,5 +1,5 @@
 title: Tree Ring Memory
-description: Tree Ring Memory 3.4.2 integrates Agent Zero with bundled Tree Ring 0.15.12, native receipt-backed cross-session lifecycle recall, bounded agent-mediated automatic capture, persistent project-level writer identity, and shared multi-agent memory.
+description: Tree Ring Memory 3.4.3 bundles Tree Ring 0.15.14 for Linux ARM64 and x86-64. Agents can recall project decisions across sessions, keep private notes scoped to their owners, and save durable outcomes at the end of a turn. Supports offline ZIP installation and receipt-backed activation.
 github: https://github.com/TerminallyLazy/tree-ring-memory-agent-zero
 tags:
   - memory
