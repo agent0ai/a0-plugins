@@ -1,14 +1,14 @@
-title: ACP Chat
+title: ACP Direct Chat
 description: Chat with Claude Code, Codex, Pi, OpenCode, GitHub Copilot, Cursor, Antigravity or Grok Build right in an Agent Zero chat. The coding agent answers directly over the Agent Client Protocol with its own sign-in and plan, so the chat needs no API key. Pick the agent, its model and effort below the message box. Replies stream in, thoughts and actions show as steps, attachments go along, and follow-ups continue the same session.
-github: https://github.com/3clyp50/acp_chat
+github: https://github.com/3clyp50/acp_direct_chat
 tags:
   - agents
-  - llm
+  - acp
   - development
   - integration
   - ui
 screenshots:
-  - https://raw.githubusercontent.com/3clyp50/acp_chat/main/screenshots/chat.webp
-  - https://raw.githubusercontent.com/3clyp50/acp_chat/main/screenshots/picker.webp
-  - https://raw.githubusercontent.com/3clyp50/acp_chat/main/screenshots/model.webp
-  - https://raw.githubusercontent.com/3clyp50/acp_chat/main/screenshots/status.webp
+  - https://raw.githubusercontent.com/3clyp50/acp_direct_chat/main/screenshots/chat.webp
+  - https://raw.githubusercontent.com/3clyp50/acp_direct_chat/main/screenshots/picker.webp
+  - https://raw.githubusercontent.com/3clyp50/acp_direct_chat/main/screenshots/model.webp
+  - https://raw.githubusercontent.com/3clyp50/acp_direct_chat/main/screenshots/status.webp
