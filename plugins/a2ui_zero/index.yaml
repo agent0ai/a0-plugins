@@ -1,5 +1,5 @@
-title: a2ui-zero
-description: Rich, interactive AI responses directly in Agent Zero chat. Compose cards, images, audio, video, comparisons, and forms at runtime; choices and submitted answers continue the conversation. Uses A2UI v0.9.1 with a native component catalog and Agent Zero design tokens.
+title: Interactions
+description: Follow the agent's steps in a live list above the message box, answer its questions with a click, and start the follow-up tasks it suggests in a new chat with your choice of project, agent and model preset. Agents can also compose rich cards, forms, comparisons, images, audio and video right in the chat. Formerly a2ui-zero.
 github: https://github.com/3clyp50/a2ui-zero
 tags:
   - ui
@@ -7,5 +7,8 @@ tags:
   - tools
   - integration
 screenshots:
+  - https://raw.githubusercontent.com/3clyp50/a2ui-zero/main/docs/screenshots/question.png
+  - https://raw.githubusercontent.com/3clyp50/a2ui-zero/main/docs/screenshots/progress.png
+  - https://raw.githubusercontent.com/3clyp50/a2ui-zero/main/docs/screenshots/suggestion.png
   - https://raw.githubusercontent.com/3clyp50/a2ui-zero/main/docs/screenshots/comparison-layout.png
   - https://raw.githubusercontent.com/3clyp50/a2ui-zero/main/docs/screenshots/media-cards.png
