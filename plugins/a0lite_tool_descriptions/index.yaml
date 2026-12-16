@@ -1,0 +1,7 @@
+title: A0 Lite Tool descriptions
+description: Require a short description in every tool call and show it ahead of the call.
+github: https://github.com/cucumberian/a0lite-tool-descriptions
+tags:
+  - llm
+  - workflow
+  - ui
