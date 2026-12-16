@@ -1,0 +1,10 @@
+title: Ollama Quick
+description: Search installed Ollama models from the Agent Zero chat composer. Switch the active chat and the default for new chats using one reusable preset. Designed for Docker Desktop with Ollama on the host.
+github: https://github.com/Royalbe21/ollama-quick
+tags:
+  - ollama
+  - local-models
+  - chat
+  - productivity
+screenshots:
+  - https://raw.githubusercontent.com/Royalbe21/ollama-quick/main/webui/example.png
