@@ -1,0 +1,8 @@
+title: Chatora Chat Viewer
+description: Typora-inspired offline read-only Markdown chat viewer for Agent Zero. Read full conversations or single messages in a docked Right-Canvas, Floating Window, Full-Viewport Presentation Overlay, 80vh draggable Split View (reveal composer), or print-ready Pop-out Tab. Includes six offline themes, live pane-width-aware reading presets, collapsible Outline/TOC, KaTeX math, Ace code highlighting, configurable toggle shortcut (Ctrl+Shift+A), and toggleable inline chat table wrapping.
+github: https://github.com/revworxai/chatora-chat-viewer
+tags:
+  - ui
+  - documents
+  - workflow
+  - tools
