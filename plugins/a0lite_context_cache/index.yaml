@@ -1,0 +1,6 @@
+title: A0 Lite Context cache percent
+description: Shows the prompt cache hit percent beside the context size in the status line.
+github: https://github.com/cucumberian/a0lite-context-cache
+tags:
+  - ui
+  - llm
