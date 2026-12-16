@@ -1,0 +1,5 @@
+title: A0 Lite Footer clock and cache
+description: Shows the current time at the right edge of the hints row and the prompt cache hit percent beside the context size.
+github: https://github.com/cucumberian/a0lite-footer-clock
+tags:
+  - ui
