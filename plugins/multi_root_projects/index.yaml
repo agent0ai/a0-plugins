@@ -1,0 +1,8 @@
+title: Multi-Root Projects
+description: Manage multiple independent Git repository roots inside one Agent Zero project workspace. Each repository keeps its own branch, remote and history while the project stays shared; includes clone, register, fetch and fast-forward-only pull with safe Git handling.
+github: https://github.com/EnigmaEngien/Multi-root-projects
+tags:
+  - tools
+  - workflow
+  - github
+  - development
