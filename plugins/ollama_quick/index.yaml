@@ -1,0 +1,10 @@
+title: Ollama Quick
+description: Search installed Ollama models in the chat composer. Switch the active chat and default for new chats with one preset. Optionally use the same model for utility tasks to save memory.
+github: https://github.com/Royalbe21/ollama-quick
+tags:
+  - ollama
+  - local-models
+  - chat
+  - productivity
+screenshots:
+  - https://raw.githubusercontent.com/Royalbe21/ollama-quick/main/webui/example.png
