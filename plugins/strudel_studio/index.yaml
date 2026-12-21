@@ -1,5 +1,5 @@
 title: Strudel Studio
-description: Compose, perform, and record Strudel music with Agent Zero in a shared editor. Includes revision-checked edits, samples, scenes, a mixer, WAV recording, 27 skills, and optional Koala Sampler exchange. Preview and share eight seconds of music, Studio video, or both with gpt-6.3-astra. Clip sharing requires server-side ffprobe and direct OpenAI Responses access.
+description: Compose, perform, and record Strudel music alongside Agent Zero with revision-checked edits, samples, scenes, a mixer, WAV recording, 27 skills, and optional Koala Sampler exchange. Preview and share eight-second clips with gpt-6.3-astra via your connected Codex/ChatGPT account or the OpenAI API. Codex shares music and sampled video frames without an API key or server FFmpeg.
 github: https://github.com/TerminallyLazy/a0-strudel-studio
 tags:
   - audio
@@ -8,5 +8,5 @@ tags:
   - ui
   - integration
 screenshots:
-  - https://raw.githubusercontent.com/TerminallyLazy/a0-strudel-studio/v0.2.0/docs/studio-wide.png
-  - https://raw.githubusercontent.com/TerminallyLazy/a0-strudel-studio/v0.2.0/docs/studio-narrow.png
+  - https://raw.githubusercontent.com/TerminallyLazy/a0-strudel-studio/v0.2.1/docs/studio-wide.png
+  - https://raw.githubusercontent.com/TerminallyLazy/a0-strudel-studio/v0.2.1/docs/studio-narrow.png
