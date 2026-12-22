@@ -1,0 +1,9 @@
+title: TinyFish Search
+description: Adds tinyfish_search (web search with title, URL, snippet and date when known) and tinyfish_fetch (reads up to 10 pages as clean markdown) next to the built-in SearXNG search_engine. SearXNG stays the default. Needs a TinyFish API key, set in the plugin settings or as TINYFISH_API_KEY in Agent Zero secrets.
+github: https://github.com/KeithZhai/a0-tinyfish-search
+tags:
+  - web-search
+  - search
+  - tools
+  - api
+  - integration
