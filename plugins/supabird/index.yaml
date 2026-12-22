@@ -1,0 +1,8 @@
+title: SupaBird
+description: Save drafts, read your posts and analytics, and schedule social media posts through the SupaBird API. The skill asks you before anything is published. Needs a SupaBird Pro or trial account and an API key.
+github: https://github.com/Farid18baku/a0-plugin-supabird
+tags:
+  - api
+  - integration
+  - scheduling
+  - automation
