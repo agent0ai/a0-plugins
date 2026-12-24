@@ -1,6 +1,6 @@
 title: LLM Wiring
 description: Extensible OpenAI Responses, Chat Completions and Anthropic Messages transports for A0Lite
-github: https://github.com/cheeseonamonkey/llm_wiring
+github: https://github.com/cheeseonamonkey/a0-llm-wiring
 tags:
   - llm
   - provider
