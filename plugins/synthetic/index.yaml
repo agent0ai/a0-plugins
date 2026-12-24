@@ -1,0 +1,7 @@
+title: Synthetic
+description: Synthetic's OpenAI-compatible API and hosted model catalog as an A0Lite provider, on the llm_wiring Chat Completions transport with a verified catalog.
+github: https://github.com/cheeseonamonkey/synthetic
+tags:
+  - llm
+  - provider
+  - integration
