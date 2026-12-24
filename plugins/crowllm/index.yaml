@@ -1,0 +1,7 @@
+title: CrowLLM
+description: CrowLLM's OpenAI-compatible model gateway as an A0Lite provider, on the llm_wiring Chat Completions transport with a verified catalog.
+github: https://github.com/cheeseonamonkey/crowllm
+tags:
+  - llm
+  - provider
+  - integration
