@@ -1,0 +1,7 @@
+title: Thinking Machines
+description: Thinking Machines (Tinker Serving) as an A0Lite provider, on the llm_wiring Anthropic Messages transport with the published Serving roster as its verified catalog.
+github: https://github.com/cheeseonamonkey/thinkingmachines
+tags:
+  - llm
+  - provider
+  - integration
