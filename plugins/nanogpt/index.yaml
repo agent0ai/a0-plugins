@@ -1,0 +1,7 @@
+title: NanoGPT
+description: NanoGPT's OpenAI-compatible model API as an A0Lite provider, on the llm_wiring Chat Completions transport with a verified catalog.
+github: https://github.com/cheeseonamonkey/nanogpt
+tags:
+  - llm
+  - provider
+  - integration
