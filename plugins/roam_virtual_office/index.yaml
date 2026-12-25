@@ -1,0 +1,7 @@
+title: "Roam Virtual Office"
+description: "Connects Agent Zero to Roam, the virtual office at ro.am, through its hosted MCP server: chat, meetings, transcripts, recordings, calendar, events and people. Gives the setup steps and Roam's API skill, and adds no tools of its own. Requires a Roam account and a Roam personal access token."
+github: https://github.com/WonderInventions/roam-plugins
+tags:
+  - integration
+  - tools
+  - workflow
