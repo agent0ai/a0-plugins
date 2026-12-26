@@ -1,0 +1,13 @@
+title: Suprsonic Video
+description: >-
+  Read, watch, subtitle or download a public video from its link (YouTube, TikTok, Instagram, X, Facebook) with one tool.
+  The video is fetched by Suprsonic's hosted server, so it also works on a VPS where YouTube asks yt-dlp to sign in to
+  confirm you're not a bot. Files are saved in the work folder. Requires a Suprsonic API key in Secrets; calls use its
+  credits (25 free).
+github: https://github.com/founden-bot/a0-suprsonic-video
+tags:
+  - video
+  - audio
+  - tools
+  - api
+  - integration
