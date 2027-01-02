@@ -1,0 +1,9 @@
+title: Xanguard X Monitor
+description: Real-time X/Twitter user lookup, recent tweets, live B2B WebSocket latency telemetry, and stream target management via the Xanguard B2B API. Latency checks work without an API key; X/Twitter lookups and target management require XANGUARD_API_KEY.
+github: https://github.com/xanguard-tech/xanguard-agent-zero
+tags:
+  - api
+  - integration
+  - monitoring
+  - search
+  - tools
