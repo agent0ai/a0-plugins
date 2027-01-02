@@ -1,5 +1,5 @@
 title: Neon Intelligence
-description: Makes Gemini 4 Neon work in Agent Zero Responses mode through Surplus Intelligence - sets tool_choice to auto, trims MCP tools from the native tool list, and sends per-model reasoning effort unclamped. Adds a sidebar visor with the Surplus credit balance and user-set colour thresholds, runway, spend, savings versus direct and cache hit rate per model over 7, 30 or 90 days. Requires the surplus_intelligence plugin; the mcp2cli plugin is recommended for MCP access in G4N chats.
+description: Makes Gemini 4 Neon work in Agent Zero Responses mode through Surplus Intelligence - sets tool_choice to auto, trims native MCP tools, sends per-model reasoning effort unclamped and fills in complete tool schemas. Adds a sidebar visor with the Surplus credit balance and colour thresholds, runway, spend, savings versus direct and cache hit rate per model over 7, 30 or 90 days. Requires the surplus_intelligence plugin; the mcp2cli plugin is recommended for MCP access in G4N chats.
 github: https://github.com/revworxai/neon_intelligence
 tags:
   - llm
