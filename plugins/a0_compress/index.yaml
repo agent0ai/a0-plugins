@@ -1,0 +1,10 @@
+title: A0 Compress
+description: Reversible tool-output compression with zero dependencies. Shrinks bulky outputs of any tool so a long job does not fill the context window, and keeps every original so the agent can restore it with a0_compress_restore. Never cuts code or the agent's own answers; on any error the raw output passes through. Runs on the Python standard library only - no pip install, no outside service, no downloaded binary. Levels - light (lossless), medium, high (utility-model summaries), adaptive.
+github: https://github.com/King0James0/a0-compress
+tags:
+  - tools
+  - llm
+  - agents
+  - optimization
+screenshots:
+  - https://raw.githubusercontent.com/King0James0/a0-compress/main/assets/before-after.jpg
