@@ -1,0 +1,9 @@
+title: Lite
+description: A minimal agent profile built around one terminal, with a short prompt and memory and MCP off by default. It will not remember you, but it will get it done.
+github: https://github.com/linkliti/a0-lite-agent
+tags:
+  - agents
+  - tools
+  - prompting
+  - cli
+  - development
