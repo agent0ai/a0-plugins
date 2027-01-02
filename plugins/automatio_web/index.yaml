@@ -1,0 +1,9 @@
+title: Automatio Web
+description: Adds automatio_search and automatio_read tools next to the built-in search, through the Automatio API. Needs an AUTOMATIO_API_KEY; calls are paid in Automatio credits (1,000 free on a new account).
+github: https://github.com/automatio-co/a0-automatio
+tags:
+  - web-search
+  - search
+  - tools
+  - api
+  - integration
