@@ -1,5 +1,5 @@
-title: "Key-Aware Management Engine - API Rotation"
-description: "Many API keys and models as one pool, so rate limits and quota errors never stop your agent. Paste your keys comma-separated in one provider field: KAME picks the healthiest key for every call and moves to your next model when one is busy. Any provider, zero setup."
+title: "KAME - API key rotation"
+description: "Your agent keeps answering when an API key hits its limit (429, quota). Paste several keys in your provider's key field, separated by commas: KAME switches by itself, and asks your next model when one is busy or slow. Your agent knows it too: ask it how its keys are. Works with any provider. Free. To install: add this plugin, paste your keys, restart Agent Zero."
 github: https://github.com/Kame696/kame-api-rotation-for-agent-zero
 tags:
   - api
@@ -7,3 +7,6 @@ tags:
   - google
   - secrets
   - integration
+screenshots:
+  - https://raw.githubusercontent.com/Kame696/kame-api-rotation/main/assets/agent-zero-models.png
+  - https://raw.githubusercontent.com/Kame696/kame-api-rotation/main/assets/agent-zero-menu.png
