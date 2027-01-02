@@ -1,0 +1,7 @@
+title: Bitpont Routes
+description: Check whether Bitpont lists an ETH to USDC swap on Base or Arbitrum, or a USDC bridge from Ethereum to Base or Base to Arbitrum or Solana. The skill verifies network and token identifiers before returning a Bitpont link for manual review. No wallet access or transaction execution. Bitpont can earn fees on completed swaps and bridges.
+github: https://github.com/bitpont/agent-zero-bitpont
+tags:
+  - tools
+  - workflow
+  - api
